@@ -185,6 +185,13 @@ public class CommerceOrderValidatorRegistryImpl
 				validate(locale, commerceOrderItem));
 		}
 
+		for (CommerceOrderItem commerceOrderItem :
+				commerceOrder.getCommerceOrderItems()) {
+
+			commerceOrderValidatorResults.addAll(
+				validate(locale, commerceOrderItem));
+		}
+
 		return commerceOrderValidatorResults;
 	}
 
